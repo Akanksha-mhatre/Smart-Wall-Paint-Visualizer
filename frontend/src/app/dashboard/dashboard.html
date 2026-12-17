@@ -1,0 +1,57 @@
+
+
+<div class="dashboard-container">
+
+  <header class="dashboard-header">
+    <div>
+      <h1>Welcome to SmartPaint!</h1>
+      <p>Transform your walls with beautiful colours.</p>
+    </div>
+
+    <div class="account-area">
+      <button class="user-avatar" (click)="openAccount()">A</button>
+
+      <div class="account-menu" *ngIf="showAccount">
+        <h3>My Account</h3>
+        <p>Welcome to SmartPaint!</p>
+        <button (click)="logout()">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="welcome-card">
+    <div>
+      <h2>Give Your Room a New Look</h2>
+      <p>Explore colours and preview how they look on your walls.</p>
+      <button (click)="openPaint()">Start Painting</button>
+    </div>
+    <div class="paint-icon">🎨</div>
+  </section>
+
+  <h2>Your Workspace</h2>
+
+  <div class="dashboard-cards">
+
+    <div class="dashboard-card" (click)="openPaint()">
+      <span>🎨</span>
+      <h3>Paint Visualizer</h3>
+      <p>Try different wall colours.</p>
+    </div>
+
+    <div class="dashboard-card" (click)="openProjects()">
+      <span>📁</span>
+      <h3>My Projects</h3>
+      <p>Manage your room designs.</p>
+    </div>
+
+    <div class="dashboard-card" (click)="openSavedDesigns()">
+      <span>⭐</span>
+      <h3>Saved Designs</h3>
+      <p>View your favourite designs.</p>
+    </div>
+
+  </div>
+
+  <footer>SmartPaint © 2026 | Smart Wall Paint Visualizer</footer>
+
+</div>

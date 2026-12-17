@@ -1,0 +1,47 @@
+<div class="register-page">
+  <div class="register-card">
+    <h1>🎨 SmartPaint</h1>
+    <h2>Create Account</h2>
+    <p>Register to start designing your room.</p>
+
+    <form (ngSubmit)="register()">
+      <input
+        type="text"
+        name="name"
+        [(ngModel)]="name"
+        placeholder="Full Name"
+        required
+      />
+
+      <input
+        type="email"
+        name="email"
+        [(ngModel)]="email"
+        placeholder="Email Address"
+        required
+      />
+
+      <input
+        type="password"
+        name="password"
+        [(ngModel)]="password"
+        placeholder="Password"
+        required
+      />
+
+      <input
+        type="password"
+        name="confirmPassword"
+        [(ngModel)]="confirmPassword"
+        placeholder="Confirm Password"
+        required
+      />
+
+      <p class="error" *ngIf="error">{{ error }}</p>
+
+      <button type="submit">Create Account</button>
+    </form>
+
+    <p>Already have an account? <a routerLink="/login">Login</a></p>
+  </div>
+</div>

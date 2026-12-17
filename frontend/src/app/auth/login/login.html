@@ -1,0 +1,36 @@
+
+<div class="login-page">
+  <div class="login-card">
+    <div class="logo">🎨</div>
+    <h1>SmartPaint</h1>
+    <p>Transform your room with beautiful colours.</p>
+
+    <form (ngSubmit)="login()">
+      <label>Email Address</label>
+      <input
+        type="email"
+        name="email"
+        [(ngModel)]="email"
+        placeholder="Enter your email"
+        required
+      />
+
+      <label>Password</label>
+      <input
+        type="password"
+        name="password"
+        [(ngModel)]="password"
+        placeholder="Enter your password"
+        required
+      />
+
+      <p class="error" *ngIf="errorMessage">
+        {{ errorMessage }}
+      </p>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <p class="footer">SmartPaint – Wall Paint Visualizer</p>
+  </div>
+</div>

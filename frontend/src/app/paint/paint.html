@@ -1,0 +1,16 @@
+<div class="paint-container">
+  <h1>SmartPaint Visualizer</h1>
+  <p>Upload your room image and start visualizing wall colours.</p>
+
+  <a href="/dashboard">Back to Dashboard</a>
+
+  <div class="upload-box">
+    <h2>Upload Your Room Image</h2>
+    <input type="file" accept="image/*" (change)="onImageUpload($event)">
+
+    <div *ngIf="roomImage">
+      <h3>Your Room Preview</h3>
+      <img [src]="roomImage" alt="Room preview">
+    </div>
+  </div>
+</div>

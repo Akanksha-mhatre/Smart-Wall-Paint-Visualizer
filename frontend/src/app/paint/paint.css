@@ -1,0 +1,24 @@
+.paint-container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.upload-box {
+  margin-top: 30px;
+  padding: 30px;
+  border: 2px dashed #777;
+  border-radius: 12px;
+  background: #f5f5f5;
+}
+
+input {
+  margin: 20px 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  max-height: 450px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
